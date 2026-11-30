@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.8
+
+### Changed
+
+- The `content` prop of `AutoSizeItem` is now required in its TypeScript types, so callers always supply the slide markup — e.g. `<div><img className="pswp__img" src={src} alt={alt} /></div>` — instead of relying on PhotoSwipe's default image; runtime behavior is unchanged from 1.0.7
+
 ## 1.0.7
 
 ### Fixed
