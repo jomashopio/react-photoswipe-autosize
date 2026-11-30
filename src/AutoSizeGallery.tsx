@@ -337,11 +337,15 @@ export function AutoSizeGallery({
 
 // ─── AutoSizeItem ───────────────────────────────────────────────────
 
-export type AutoSizeItemProps = Omit<ItemProps<HTMLElement>, 'width' | 'height'> & {
+export type AutoSizeItemProps = Omit<
+  ItemProps<HTMLElement>,
+  'width' | 'height' | 'content'
+> & {
   /** Override width if you DO know it (bypasses auto-detection for this item) */
   width?: number | string
   /** Override height if you DO know it (bypasses auto-detection for this item) */
   height?: number | string
+  content: NonNullable<ItemProps<HTMLElement>['content']>
 }
 
 export function AutoSizeItem({
